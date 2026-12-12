@@ -1,0 +1,136 @@
+version: "1.0"
+channels:
+  - brand_id: "BMW"
+    channel_title: "BMW"
+    handle: "@BMW"
+    country: "DE"
+    target_markets: ["DE", "FR", "GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mega"
+
+  - brand_id: "BMW"
+    channel_title: "BMW Deutschland"
+    handle: "@BMWDeutschland"
+    country: "DE"
+    target_markets: ["DE"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "BMW"
+    channel_title: "BMW France"
+    handle: "@BMWFrance"
+    country: "FR"
+    target_markets: ["FR"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "BMW"
+    channel_title: "BMW UK"
+    handle: "@BMWUK"
+    country: "GB"
+    target_markets: ["GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Mercedes-Benz"
+    channel_title: "Mercedes-Benz"
+    handle: "@MercedesBenz"
+    country: "DE"
+    target_markets: ["DE", "FR", "GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mega"
+
+  - brand_id: "Mercedes-Benz"
+    channel_title: "Mercedes-Benz Deutschland"
+    handle: "@de_mercedes-benz"
+    country: "DE"
+    target_markets: ["DE"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Mercedes-Benz"
+    channel_title: "Mercedes-Benz France"
+    handle: "@MercedesBenzFrance"
+    country: "FR"
+    target_markets: ["FR"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Mercedes-Benz"
+    channel_title: "Mercedes-Benz UK"
+    handle: "@MercedesBenzUK"
+    country: "GB"
+    target_markets: ["GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Audi"
+    channel_title: "Audi"
+    handle: "@audi"
+    country: "DE"
+    target_markets: ["DE", "FR", "GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mega"
+
+  - brand_id: "Audi"
+    channel_title: "Audi Deutschland"
+    handle: "@audide"
+    country: "DE"
+    target_markets: ["DE"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Audi"
+    channel_title: "Audi France"
+    handle: "@AudiFrance"
+    country: "FR"
+    target_markets: ["FR"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Audi"
+    channel_title: "Audi UK"
+    handle: "@AudiUK"
+    country: "GB"
+    target_markets: ["GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Porsche"
+    channel_title: "Porsche"
+    handle: "@Porsche"
+    country: "DE"
+    target_markets: ["DE", "FR", "GB"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mega"
+
+  - brand_id: "Porsche"
+    channel_title: "Porsche Deutschland"
+    handle: "@PorscheDeutschland"
+    country: "DE"
+    target_markets: ["DE"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
+
+  - brand_id: "Porsche"
+    channel_title: "Porsche France"
+    handle: "@PorscheFrance"
+    country: "FR"
+    target_markets: ["FR"]
+    niche: "eu_automotive"
+    topic_category: "Vehicles"
+    tier: "mid"
